@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './DevicePreview.css'
-import brandLogo from '../../assets/brand/talavera-white.png'
+import brandLogo from '../../assets/brand/talavera-v3.svg'
 
 function PhoneScreen({ item }) {
   const lots = item.id === 'cclf'

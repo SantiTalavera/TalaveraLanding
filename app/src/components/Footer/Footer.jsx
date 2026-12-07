@@ -1,4 +1,4 @@
-import logoBlanco from '../../assets/brand/talavera-white.png'
+import logoBlanco from '../../assets/brand/talavera-v3.svg'
 import { socialLinks, visiblePortfolio } from '../../data/content'
 import { DEMO_MODE } from '../../data/config'
 import { isSafeDestination } from '../../data/policy'
